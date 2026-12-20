@@ -1,0 +1,29 @@
+PANDUAN SINGKAT 
+===================================================
+
+Paket ini sudah berisi semua yang diminta di soal. Yang belum ada hanya HASIL ANGKA,
+karena hasilnya baru keluar setelah notebook dijalankan memakai dataset Tugas 2.
+Gampang kok, ikuti 5 langkah ini:
+
+LANGKAH 1 - Taruh dataset
+  Copy file CSV hasil preprocessing Tugas 2 ke folder ini, lalu ganti namanya jadi
+  hasil_preprocessing.csv atau ubah DATA_PATH di notebook.
+
+LANGKAH 2 - Cek nama kolom
+  Buka Tugas3_Klasifikasi_Sentimen.ipynb. Di bagian "1. Ambil dataset", pastikan
+  TEXT_COL (kolom teks bersih) dan LABEL_COL (kolom label) sama dengan di data Tugas 2.
+
+LANGKAH 3 - Jalankan notebook
+  pip install -r requirements.txt
+  jupyter notebook   -> buka notebook -> klik Run All sampai selesai.
+  (Boleh juga jalankan di Google Colab, upload notebook + CSV-nya.)
+  Setelah selesai akan muncul file: hasil_evaluasi.csv, info_data.json,
+  confusion_matrix.png, perbandingan_model.png
+
+LANGKAH 4 - Buat laporan PDF yang sudah berisi hasil asli
+  python make_report.py --github "https://github.com/nailafagihaturrahmii-dotcom/tugas-3-klasifikasi-sentimen" --matkul "Natural Language Processing" --dosen "Teuku Rizky Noviandy, S.Kom., M.Kom"
+  Hasilnya: Laporan_Tugas3_Naila_Fagihaturrahmi_25146019.pdf
+
+LANGKAH 5 - Upload ke GitHub lalu kirim
+  Upload ke repository GitHub: file .ipynb, README.md, dan hasil_preprocessing.csv.
+  Kirim PDF laporan ke dosen (link GitHub sudah ada di dalam PDF dari langkah 4).
